@@ -1,0 +1,33 @@
+{
+  "title": "t14_moreno",
+  "date": "16/10/25",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "CrucigramaNaves.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 1,
+  "mediaFiles": 9,
+  "totalSize": 651924,
+  "files": [
+    "CrucigramaNaves.jclic",
+    "CrucigramaNaves.jclic.js",
+    "favicon.ico",
+    "fondo_galaxia.gif",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "navop.png",
+    "navpre.png",
+    "navres.png",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}
